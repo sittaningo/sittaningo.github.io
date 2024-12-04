@@ -27,6 +27,8 @@ pub-status:
 
 ![A representative causal tree of subjective health](fig/causaltree_subjhealth_depth3.png){width=95% #fig-causaltree}
 
+
+
 ![Feature importance of subjective health](fig/featureimportance_subjhealth.png){width=95% #fig-featureinportance}
 
 +----------------+-----------------------------------------+----------+---------+-----------+-----------+-----------+------------+
