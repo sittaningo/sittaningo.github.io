@@ -1,15 +1,16 @@
 ---
-title: "No Widening Educational Inequality on All-cause Mortality among Japanese Older Adults, 1893-1936"
+title: "Completion or Transition? A Long-term Dynamics on Intergenerational Money Transfer after Widowhood"
 # subtitle: "The Gap-closing Approach to The Health Disparity by Social Origin of Child’s Education"
-date: 2024-08-11
+date: 2025-01-12
 author:
   - name: Shingo Nitta
     url: "https://shingonitta.com/"
     affiliation: Gakushuin University
+  - name: Misaki Matano
 categories:
-  - Health
-  - Mortality
-  - Social Inequality
+  - Widowhood
+  - Intergerational Transfer
+  - Event Study
 status: work-in-progress
 pub-info:
   links:

@@ -25,6 +25,8 @@ website:
         file: research/index.qmd
       - text: "NOTES"
         file: notes/index.qmd
+      - text: "CV"
+        file: cv/CV.pdf
 
 # {{< iconify material-symbols home-outline >}}
 
