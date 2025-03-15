@@ -1,7 +1,7 @@
 ---
 title: "Covering The Long Shadow"
 subtitle: "The Moderating Role of Children’s Education to Health Disparity by Social Origin in Japan"
-date: 2023-11-17
+date: 2025-03-14
 author:
   - name: Shingo Nitta
     url: "https://shingonitta.com/"
@@ -10,17 +10,9 @@ categories:
   - Health
   - Multigeneration
   - Causal Inference
-status: work-in-progress
+status: peer-reviewed-papers
 pub-info:
-  links:
-    # - name: Working Paper
-    #   url: "yanagimoto_why_2023.pdf"
-    #   local: true
-    #   icon: fa-solid fa-file-pdf
-    # - name: Slides (SEHO2023)
-    #   url: "seho2023_yanagimoto.pdf"
-    #   local: true
-    #   icon: fa-solid fa-chalkboard-user
+  journal: Social Science & Medicine
 hide-detail: true
 pub-status: 
   # status: Writing
