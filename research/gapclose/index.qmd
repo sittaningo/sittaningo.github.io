@@ -11,9 +11,10 @@ categories:
   - Multigeneration
   - Causal Inference
 status: peer-reviewed-papers
+paperlink: "https://doi.org/10.1016/j.socscimed.2025.117966"
 pub-info:
   journal: Social Science & Medicine
-hide-detail: true
+hide-detail: false
 pub-status: 
   # status: Writing
   # class: warning

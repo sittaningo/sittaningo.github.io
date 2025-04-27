@@ -23,7 +23,11 @@
                             <% } %>
                         </p>
                         <p class="subtitle listing-subtitle">
-                            <%= item.subtitle %>
+                            <% if (item['hide-detail']) { %>
+                                <%= item.subtitle %>
+                            <% } else { %>
+                                <a href="<%- item['paperlink'] %>"><%= item.subtitle %></a>
+                            <% } %>
                         </p>
                         <% if (item.authors) { %>
                             <% coauthors = item.authors.filter(author => author.name != "Shingo Nitta") %>
