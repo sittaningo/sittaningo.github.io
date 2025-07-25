@@ -12,9 +12,10 @@ categories:
   - Older Workers
   - Occupational Mobility
 status: peer-reviewed-papers
+paperlink: "https://doi.org/10.60455/sagj.16.1_23"
 pub-info:
   coauthors: >-
     村山洋史・菅原育子
   journal: 応用老年学
-hide-detail: true
+hide-detail: false
 ---

@@ -6,6 +6,8 @@ about:
     links: 
       - text: "{{< fa brands x-twitter >}} X"
         href: https://twitter.com/shingo_nitta
+      - text: "{{< iconify bi bluesky >}} bluesky"
+        href: https://bsky.app/profile/shingo-nitta.bsky.social
       - icon: github
         text: Github
         href: https://github.com/sittaningo
