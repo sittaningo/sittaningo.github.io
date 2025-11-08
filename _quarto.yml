@@ -10,6 +10,7 @@ project:
 website:
   title: "Shingo Nitta"
   favicon: "{{< fluent animal-turtle-20-regular >}}"
+  google-analytics: "G-2PTNBK5B3H"
   # site-url: https://shingonitta.com
   # repo-url: https://github.com/ningositta/ningositta.github.io
 
