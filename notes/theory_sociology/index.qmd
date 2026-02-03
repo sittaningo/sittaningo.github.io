@@ -39,7 +39,33 @@ categories:
 
 個人的にはこの理論化こそが理論を理解する上で最も肝要な概念であると考えています。実証研究ではしばしば自分の研究の仮説を立てるために理論を持ってくるという、消費的な用法が見られます。しかしより重要なのは自分の研究結果が「理論にとって」どのような意味を持つのかということです。そのために必要なのは自分の研究結果それ自体をより抽象的な概念に昇華し、理論がうまく作動しない場面を突き止めたり、理論がよりはっきり現れるタイミングを同定したりする作業です。その必要性のみならず思考の枠組みも提供する点で非常に意義のある論文です。
 
-# 理論化②：理論の複雑さ
+# 理論化②：理論と古典
+
+Anicker, Fabian. 2026. “The Art of Saying No: Hermeneutic Theorizing and the Force of Negation.” *Sociological Theory*. doi:10.1177/07352751251413221.
+
+理論化の過程に欠くべからざるものがデータです。理論的に導出された経験的な仮説を支持したり、そこから考えうるメカニズムを抽象化したりして理論化は行われます。Anicker（2026）はこのデータ中心主義を批判し、古典ですでに論じられた理論の解釈から理論化を行うことを提案します。
+
+既存理論の解釈による理論化を行うためにAnicker（2026）は2つのプロセスを提案しています。①既存理論を問い---答えという関係から最大限好意的に解釈する、②理論が食い違う現実から既存理論の「規定的否定」を行う、というプロセスです。実証研究者がこのプロセスを論文に落とし込むのは難しそうですが、古典を紋所として使う代わりに、具体的な仮説を導出する「中範囲の理論」的に用いるのは考えを広げる良い方法かもしれません。
+
+# 理論のイメージ①：社会カテゴリ
+
+Monk, Ellis P. 2022. “Inequality without Groups: Contemporary Theories of Categories, Intersectional Typicality, and the Disaggregation of Difference.” *Sociological Theory* 40(1):3–27. doi:10.1177/07352751221076863.
+
+理論には具体的な調査項目に密接に結びついた概念・仮説を提供する中範囲の理論と、より抽象的でより社会全体を大きく描写するような誇大理論がありますが、個人的にはその中間があると考えています。それを抽象的には整理できていないのですが、Monk（2022）は誇大理論と中範囲の理論を橋渡しするような、適切に抽象的な理論を提供しており、ぼんやりと掴むためのガイドになります。
+
+いわゆる「インターセクショナリティ」の理論ですが、それを「たんなるカテゴリの組み合わせではない」という批判にとどめることなく、社会カテゴリをどのように再検討するべきなのかを具体的に提示しています。社会カテゴリをnominal membershipとして捉える代わりに、カテゴリのcueや中心としてのpercieved typicalityといった概念を提供しています（この具体的な応用例としてHong（2025）[^2]なども参照のこと）。「不平等」や「社会カテゴリ」は「教育格差」や「人種」についての理論よりも抽象度が高いため、理論のイメージがより膨らむのではないかと思います。
+
+[^2]: Hong, Chen-Shuo. 2025. “Networks Beyond Categories: A Computational Approach to Examining Gender Homophily.” *Sociological Methods & Research*. doi:10.1177/00491241251321152.
+
+
+<!-- 具体的に自分の実証研究で理論をどのように用いるかはAmerican Sociological ReviewやAmerican Journal of Sociologyに載っている実証研究を参考にするべきです。 -->
+
+# 理論のイメージ②：ライフコース
+
+Fasang, Anette Eva, Rob J. Gruijters, and Zachary Van Winkle. 2024. “The Life Course Boat: A Theoretical Framework for Analyzing Variation in Family Lives across Time, Place, and Social Location.” *Journal of Marriage and Family*. doi:10.1111/jomf.13012.
+
+
+# 反・理論①：理論の複雑さ
 
 Healy, Kieran. 2017. “Fuck Nuance.” *Sociological Theory* 35(2):118–27. doi:[10.1177/0735275117709046.](https://journals.sagepub.com/doi/abs/10.1177/0735275117709046)
 
@@ -62,7 +88,6 @@ Healy, Kieran. 2017. “Fuck Nuance.” *Sociological Theory* 35(2):118–27. do
 
 # 理論化③：思考道具
 
-Anicker, Fabian. 2026. “The Art of Saying No: Hermeneutic Theorizing and the Force of Negation.” *Sociological Theory*. doi:10.1177/07352751251413221.
 
 Besbris, Max, and Shamus Khan. 2017. “Less Theory. More Description.” Sociological Theory 35(2):147–53. doi:10.1177/0735275117709776.
 
@@ -71,6 +96,6 @@ Brandmayr, Federico. 2021. “Are Theories Politically Flexible?” Sociological
 Hirschman, Daniel. 2016. “Stylized Facts in the Social Sciences.” Sociological Science 3:604–26. doi:10.15195/v3.a26.
 
 
+
 # おわりに
 
-いざまとめてみると因果推論のために用いられてきた傾向がやはりつよく、記述志向の社会学者にとってはあまり実践的ではないな…と思いました。科学コミュニケーションツールとしてのDAGはいまだ発展途上なので、上述の論文で述べられたことが疑う余地なく正しいわけではないのですが、考えなしに交絡調整をしたり、つよい仮定を伴うモデルを無批判に組むよりはすこしだけ改善されている枠組みだと考えています。DAGの活用によって、円滑な科学コミュニケーション、ひいては透明で再現可能な社会学が発展するといいなと思います。
