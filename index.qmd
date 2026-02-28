@@ -43,7 +43,9 @@ listing:
 ---
 
 :::{#hero-heading}
-I am a scholar of social inequality, aging, and health. My research interests lie in how social inequality changes across the life course, including in old age. I use causal inference and machine learning to study the social processes of aging and the mechanisms that generate inequality.
+I am a scholar of social inequality, aging, and health, with a special emphasis on Japanese context. My research interests lie in how social inequality changes across the life course, including in old age. I use causal inference and machine learning methods to study the social processes of aging and the mechanisms that generate inequality. 
+
+My work is published in *Social Science & Medicine* and journals in Japanese. 
 :::
 
 
@@ -77,6 +79,7 @@ I am a scholar of social inequality, aging, and health. My research interests li
 
 <p style="text-align: left;">最新のCurriculum Vitae（履歴書・業績リスト）は以下のPDFよりご確認いただけます。</p>
 
+
 <div style="text-align: center; margin-top: 20px;">
   <iframe src="cv/CV.pdf" width="100%" height="600px" style="border: 1px solid #ccc; border-radius: 8px;"></iframe>
 </div>
@@ -84,5 +87,6 @@ I am a scholar of social inequality, aging, and health. My research interests li
 <div style="text-align: right; margin-top: 10px;">
   <a href="cv/CV.pdf" target="_blank" class="read-more-btn">↗ 別タブでCVを開く</a>
 </div>
+
 
 </div>
