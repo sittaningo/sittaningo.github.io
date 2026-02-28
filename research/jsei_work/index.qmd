@@ -1,11 +1,11 @@
 ---
-title: "職業的地位が高齢期の就業行動に与える影響"
-subtitle: "ジェンダーによる効果の異質性に着目して"
+title: "The Effects of Occupational Status on Work beyond Pensionable Age"
+subtitle: "Focusing on the Gendered Effect"
 date: 2024-04-07
 author:
-  - name: 新田真悟
+  - name: Shingo Nitta
     url: "https://shingonitta.com/"
-    affiliation: 日本学術振興会、学習院大学
+    affiliation: JSPS, Gakushuin University
 categories:
   - Older Workers
   - Occupation
@@ -13,7 +13,7 @@ categories:
 status: peer-reviewed-papers
 paperlink: "https://doi.org/10.4057/jsr.74.768"
 pub-info:
-  journal: 社会学評論
+  journal: Sociological Theory and Methods
 hide-detail: false
 ---
 

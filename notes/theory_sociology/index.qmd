@@ -5,6 +5,11 @@ author: 新田真悟
 categories:
   - Sociology
   - Theory
+description: "社会学における理論の位置付けと考え方"
+open-graph:
+  description: "社会学における理論の位置付けと考え方"
+twitter-card:
+  card-style: summary_large_image
 ---
 
 # はじめに

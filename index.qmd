@@ -1,9 +1,16 @@
 ---
 title: "Shingo Nitta"
+subtitle: "Lecturer, Faculty of Urban Innovation, Yokohama National University"
 image: "image/profile.png"
 about: 
-    template: jolla
+    template: trestles
+    id: hero-heading
+    image-width: 15em
+    image-shape: round
     links: 
+      - icon: envelope
+        text: Email
+        href: mailto:shingonitta.mail@gmail.com
       - text: "{{< fa brands x-twitter >}} X"
         href: https://twitter.com/shingo_nitta
       - text: "{{< iconify bi bluesky >}} bluesky"
@@ -15,7 +22,67 @@ about:
         href: https://researchmap.jp/shingonitta
       - text: "{{< iconify simple-icons googlescholar >}} Google Scholar"
         href: https://scholar.google.com/citations?user=KrrAMdcAAAAJ&hl=ja
+      - text: "{{< fa brands orcid >}} ORCID"
+        href: https://orcid.org/0009-0003-0643-0271
+listing:
+  - id: profile-preview
+    contents: "profile/*/index.qmd"
+    sort: "title desc"
+    template: format/profile/listing.ejs
+    max-items: 3
+  - id: research-preview
+    contents: "research/*/index.qmd"
+    sort: "date desc"
+    template: format/research/listing.ejs
+    max-items: 3
+  - id: notes-preview
+    contents: "notes/*/index.qmd"
+    sort: "date desc"
+    template: format/notes/list.ejs
+    max-items: 3
 ---
 
-日本学術振興会特別研究員PD（学習院大学法学部政治学科）
+:::{#hero-heading}
+I am a scholar of social inequality, aging, and health. My research interests lie in how social inequality changes across the life course, including in old age. I use causal inference and machine learning to study the social processes of aging and the mechanisms that generate inequality.
+:::
 
+
+## PROFILE {style="text-align: left;"}
+
+:::{#profile-preview}
+:::
+<div style="text-align: right; margin-top: 10px;">
+  <a href="profile/index.qmd" class="read-more-btn">→ More</a>
+</div>
+
+<div style="max-width: 800px; margin: 0 auto;">
+
+## RESEARCH {style="text-align: left;"}
+
+:::{#research-preview}
+:::
+<div style="text-align: right; margin-top: 10px;">
+  <a href="research/index.qmd" class="read-more-btn">→ More</a>
+</div>
+
+## NOTES {style="text-align: left;"}
+
+:::{#notes-preview}
+:::
+<div style="text-align: right; margin-top: 10px;">
+  <a href="notes/index.qmd" class="read-more-btn">→ More</a>
+</div>
+
+## CV {style="text-align: left;"}
+
+<p style="text-align: left;">最新のCurriculum Vitae（履歴書・業績リスト）は以下のPDFよりご確認いただけます。</p>
+
+<div style="text-align: center; margin-top: 20px;">
+  <iframe src="cv/CV.pdf" width="100%" height="600px" style="border: 1px solid #ccc; border-radius: 8px;"></iframe>
+</div>
+
+<div style="text-align: right; margin-top: 10px;">
+  <a href="cv/CV.pdf" target="_blank" class="read-more-btn">↗ 別タブでCVを開く</a>
+</div>
+
+</div>

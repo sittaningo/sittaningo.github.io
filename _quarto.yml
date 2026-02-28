@@ -11,23 +11,15 @@ website:
   title: "Shingo Nitta"
   favicon: "{{< fluent animal-turtle-20-regular >}}"
   google-analytics: "G-2PTNBK5B3H"
-  # site-url: https://shingonitta.com
+  open-graph: true
+  twitter-card:
+    site: "@shingo_nitta"
+    card-style: summary_large_image # 画像を大きく表示
+  site-url: "https://shingonitta.com"
   # repo-url: https://github.com/ningositta/ningositta.github.io
 
 
-  navbar:
-    # pinned: true
-    left:
-      - href: index.qmd
-        text: "HOME"
-      - text: "PROFILE"
-        file: profile/index.qmd
-      - text: "RESEARCH"
-        file: research/index.qmd
-      - text: "NOTES"
-        file: notes/index.qmd
-      - text: "CV"
-        file: cv/CV.pdf
+
 
 # {{< iconify material-symbols home-outline >}}
 
