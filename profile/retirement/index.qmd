@@ -1,6 +1,6 @@
 ---
-title: "Retirement and Employment of Older Adults"
-description: "Retirement processes and the reality of employed older adults"
+title: "Work and Retirement"
+description: "Retirement processes and extending working lives"
 interestlink: "../research/#category=Older%20Workers"
 # icon: {{< fa solid fa people carry box >}}
 ---
