@@ -1,0 +1,40 @@
+seminar_ssm:
+  title: Seminar on Social Stratification and Mobility
+  date: 2026-Present
+  description: Yokohama National University
+lectures_ssm:
+  title: Lectures on Social Stratification and Mobility
+  date: 2026-Present
+  description: Yokohama National University
+studies_ssm:
+  title: Studies on Social Stratification and Mobility
+  date: 2026-Present
+  description: Yokohama National University
+studies_ssm:
+  title: Studies on Social Stratification and Mobility
+  date: 2026-Present
+  description: Yokohama National University
+sociology:
+  title: Sociology
+  date: 2026-Present
+  description: Yokohama National University
+quantitative_sociology:
+  title: Quantitative Sociology
+  date: 2025
+  description: Gakushuin University
+sociology_gu:
+  title: Sociology
+  date: 2025
+  description: Gakushuin University
+# assistant_socsur:
+#   title: 社会調査
+#   date: 2022–2023年
+#   description: 東京大学
+#   details:
+#     - 社会調査士科目A, B、ティーチングアシスタント
+# assistant_jishu:
+#   title: 社会学特殊講義・社会学特殊研究
+#   date: 2021–2022年
+#   description: 東京大学
+#   details:
+#     - 社会調査士科目C, D、ティーチングアシスタント
