@@ -48,7 +48,7 @@ I am a scholar of social inequality, aging, and health, with a special emphasis 
 My work is published in *Social Science & Medicine* and journals in Japanese. 
 
 <div style="text-align: center; margin-top: 10px;">
-  <a href="cv/cv.pdf" target="_blank" class="read-more-btn">↗ CV (PDF)</a>
+  <a href="cv/cv.pdf" target="_blank" class="read-more-btn">CV</a>
 </div>
 :::
 
