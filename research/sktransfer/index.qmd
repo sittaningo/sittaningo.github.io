@@ -10,7 +10,7 @@ categories:
   - Older Workers
   - Occupational Mobility
   - Task/Skill
-status: peer-reviewed-papers
+status: peer-reviewed-papers-ja
 paperlink: "https://doi.org/10.11218/ojjams.38.59"
 pub-info:
   journal: Sociological Theory and Methods

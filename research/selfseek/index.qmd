@@ -11,7 +11,7 @@ author:
 categories:
   - Older Workers
   - Occupational Mobility
-status: peer-reviewed-papers
+status: peer-reviewed-papers-ja
 paperlink: "https://doi.org/10.60455/sagj.16.1_23"
 pub-info:
   coauthors: >-
