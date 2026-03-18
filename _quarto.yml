@@ -1,6 +1,6 @@
 project:
   type: website
-  pre-render: "typst compile --root . cv/cv.typ cv/cv.pdf"
+  pre-render: "typst compile --root . --font-path cv/assets/font cv/cv.typ cv/cv.pdf"
   output-dir: docs
   preview: 
     # port: 5556

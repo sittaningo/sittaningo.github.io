@@ -1,2 +1,2 @@
-#import "@preview/fontawesome:0.2.1": *
+#import "@preview/fontawesome:0.4.0": *
 #fa-envelope()
