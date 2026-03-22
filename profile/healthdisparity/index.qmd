@@ -1,6 +1,6 @@
 ---
 title: "Health Inequality"
 description: "How health is stratified and differentiated"
-interestlink: "../research/index.html#category=Health"
+interestlink: "research/index.html#category=Health"
 # icon: {{< iconify heroicons scale >}}
 ---

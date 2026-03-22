@@ -93,8 +93,8 @@ My research interests lie in the sociology of aging and the life course, as well
 
 ## CV {style="text-align: left;"}
 
-<div style="text-align: center; margin-top: 20px;">
-  <iframe src="cv/cv.pdf" width="100%" height="600px" style="border: 1px solid #ccc; border-radius: 8px;"></iframe>
+<div class="cv-iframe-container" style="text-align: center; margin-top: 20px;">
+  <iframe class="cv-iframe" src="cv/cv.pdf" style="border: 1px solid #ccc; border-radius: 8px;"></iframe>
 </div>
 
 <div style="text-align: right; margin-top: 10px;">

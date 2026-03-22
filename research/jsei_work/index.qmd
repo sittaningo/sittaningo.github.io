@@ -13,7 +13,7 @@ categories:
 status: peer-reviewed-papers-ja
 paperlink: "https://doi.org/10.4057/jsr.74.768"
 pub-info:
-  journal: Sociological Theory and Methods
+  journal: Japanese Sociological Review
 hide-detail: false
 ---
 

@@ -50,7 +50,7 @@
   
   for item in items {
     block(below: 1.5em)[
-      #grid(columns: (1fr, auto),
+      #grid(columns: (1fr, auto), gutter: 1.5em,
         text(weight: "regular", size: 10pt, fill: rgb("#111827"))[#item.at("title", default: "")],
         text(size: 9pt, fill: rgb("#6b7280"))[#item.at("date", default: item.at("year", default: ""))]
       )
@@ -113,8 +113,17 @@
 = EDUCATION
 #render-entries(yaml("assets/yml/education.yml"))
 
-= SELECTED PUBLICATIONS
+= PEER-REVIEWED PUBLICATIONS
 #render-entries(yaml("assets/yml/publication.yml"))
+
+= PEER-REVIEWED PUBLICATIONS (in Japanese)
+#render-entries(yaml("assets/yml/publication_ja.yml"))
+
+= WORKING PAPERS
+#render-entries(yaml("assets/yml/working_paper.yml"))
+
+= WORK IN PROGRESS
+#render-entries(yaml("assets/yml/work_in_progress.yml"))
 
 = TEACHING
 #render-entries(yaml("assets/yml/teaching.yml"))

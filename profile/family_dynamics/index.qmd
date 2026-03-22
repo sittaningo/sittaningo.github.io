@@ -1,6 +1,6 @@
 ---
 title: "Family dynamics"
 description: "Family-related events and the generating process"
-interestlink: "../research/index.html#category=Family"
+interestlink: "research/index.html#category=Family"
 # icon: {{< iconify icon-park-twotone arena >}}
 ---
