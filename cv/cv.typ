@@ -18,7 +18,7 @@
     #text(size: 24pt, weight: "bold", fill: rgb("#111827"))[Shingo Nitta]
     #v(0.1em)
 
-    #text(size: 11pt, fill: rgb("#4b5563"))[Lecturer, Faculty of Urban Innovation, Yokohama National University]
+    #text(size: 11pt, fill: rgb("#4b5563"))[Lecturer, Institute of Urban Innovation, Yokohama National University]
     #v(0.8em)
 
     #let contact-box(content) = box(

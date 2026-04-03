@@ -1,6 +1,6 @@
 ---
 title: "Shingo Nitta"
-subtitle: "Lecturer, Faculty of Urban Innovation, Yokohama National University"
+subtitle: "Lecturer, Institute of Urban Innovation, Yokohama National University"
 image: "image/profile.jpg"
 about: 
     template: trestles
@@ -57,7 +57,7 @@ My work is published in *Social Science & Medicine* and journals in Japanese.
 
 ### RESEARCH INTEREST
 
-My research interests lie in the sociology of aging and the life course, as well as social stratification. I employ quantitative methods to study the social processes of aging and the mechanisms that generate inequality.
+<!-- My research interests lie in the sociology of aging and the life course, as well as social stratification. I employ quantitative methods to study the social processes of aging and the mechanisms that generate inequality. -->
 
 :::{#profile-preview}
 :::
