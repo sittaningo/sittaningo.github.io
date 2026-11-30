@@ -1,7 +1,22 @@
 [
   {
-    "listing": "/notes/index.html",
+    "listing": "/index.html",
     "items": [
+      "/profile/retirement/index.html",
+      "/profile/healthdisparity/index.html",
+      "/profile/family_dynamics/index.html",
+      "/research/rethet/index.html",
+      "/research/gapclose/index.html",
+      "/research/wealth/index.html",
+      "/research/widowtransfer/index.html",
+      "/research/jsei_work/index.html",
+      "/research/skilltraj/index.html",
+      "/research/sktransfer/index.html",
+      "/research/family/index.html",
+      "/research/selfseek/index.html",
+      "/notes/song_2026/index.html",
+      "/notes/han_2026/index.html",
+      "/notes/peters_2026/index.html",
       "/notes/theory_sociology/index.html",
       "/notes/klein_2025/index.html",
       "/notes/wei_2025/index.html",
@@ -21,6 +36,12 @@
     ]
   },
   {
+    "listing": "/lecture/index.html",
+    "items": [
+      "/lecture/reading_papers/index.html"
+    ]
+  },
+  {
     "listing": "/research/index.html",
     "items": [
       "/research/rethet/index.html",
@@ -35,20 +56,11 @@
     ]
   },
   {
-    "listing": "/index.html",
+    "listing": "/notes/index.html",
     "items": [
-      "/profile/retirement/index.html",
-      "/profile/healthdisparity/index.html",
-      "/profile/family_dynamics/index.html",
-      "/research/rethet/index.html",
-      "/research/gapclose/index.html",
-      "/research/wealth/index.html",
-      "/research/widowtransfer/index.html",
-      "/research/jsei_work/index.html",
-      "/research/skilltraj/index.html",
-      "/research/sktransfer/index.html",
-      "/research/family/index.html",
-      "/research/selfseek/index.html",
+      "/notes/song_2026/index.html",
+      "/notes/han_2026/index.html",
+      "/notes/peters_2026/index.html",
       "/notes/theory_sociology/index.html",
       "/notes/klein_2025/index.html",
       "/notes/wei_2025/index.html",
