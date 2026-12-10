@@ -1,0 +1,16 @@
+---
+title: "NOTES"
+description: "読んだ論文の要約や研究についてのメモ"
+listing:
+  - id: posts_2023
+    contents: "/*/index.qmd"
+    sort: "date desc"
+    template: ../format/notes/list.ejs
+    categories: true
+---
+
+:::{#notes}
+:::
+
+<br>
+<a href="../index.qmd" style="display: inline-block; margin-top: 40px; font-weight: bold; text-decoration: none; color: #444;">← Home</a>

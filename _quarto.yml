@@ -28,3 +28,4 @@ format:
   html:
     theme: 
       light: [simplex, format/custom.scss]
+    include-in-header: format/header.html

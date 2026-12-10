@@ -83,6 +83,12 @@ My work is published in *Social Science & Medicine* and journals in Japanese.
   <a href="research/index.qmd" class="read-more-btn">→ View All</a>
 </div>
 
+:::{#lecture-preview}
+:::
+<div style="text-align: right; margin-top: 10px;">
+  <a href="notes/index.qmd" class="read-more-btn">→ View All</a>
+</div>
+
 ## NOTES (in Japanese) {style="text-align: left;"}
 
 :::{#notes-preview}
@@ -91,11 +97,24 @@ My work is published in *Social Science & Medicine* and journals in Japanese.
   <a href="notes/index.qmd" class="read-more-btn">→ View All</a>
 </div>
 
+## NOTES (in Japanese) {style="text-align: left;"}
+
 ## CV {style="text-align: left;"}
 
-<div class="cv-iframe-container" style="text-align: center; margin-top: 20px;">
-  <iframe class="cv-iframe" src="cv/cv.pdf" style="border: 1px solid #ccc; border-radius: 8px;"></iframe>
+<div class="cv-iframe-container" id="cv-iframe-container" style="text-align: center; margin-top: 20px;">
 </div>
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+    var container = document.getElementById('cv-iframe-container');
+    if (window.innerWidth >= 768) {
+        container.innerHTML = '<iframe class="cv-iframe" src="cv/cv.pdf" style="border: 1px solid #ccc; border-radius: 8px; width: 100%; height: 600px;"></iframe>';
+    } else {
+        container.innerHTML = '<p style="color: #666; font-size: 0.9em; margin-bottom: 0;">Please visit the link below</p>';
+    }
+});
+</script>
+
 
 <div style="text-align: right; margin-top: 10px;">
   <a href="cv/cv.pdf" target="_blank" class="read-more-btn">↗ Open CV in New Tab</a>

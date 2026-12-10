@@ -3,3 +3,4 @@
 /.luarc.json
 
 # /_site/
+**/*.quarto_ipynb
