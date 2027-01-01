@@ -45,7 +45,7 @@ listing:
 :::{#hero-heading}
 I am a scholar of social inequality, aging, and health, with a special emphasis on Japanese context. My research interests lie in how social inequality changes across the life course, including in old age. I use causal inference and machine learning methods to study the social processes of aging and the mechanisms that generate inequality. 
 
-My work is published in *Social Science & Medicine* and journals in Japanese. 
+My work is published in *Social Science & Medicine*, *Research on Aging*, and journals in Japanese. 
 
 <div style="text-align: center; margin-top: 10px;">
   <a href="cv/cv.pdf" target="_blank" class="read-more-btn">CV</a>
@@ -83,12 +83,6 @@ My work is published in *Social Science & Medicine* and journals in Japanese.
   <a href="research/index.qmd" class="read-more-btn">→ View All</a>
 </div>
 
-:::{#lecture-preview}
-:::
-<div style="text-align: right; margin-top: 10px;">
-  <a href="notes/index.qmd" class="read-more-btn">→ View All</a>
-</div>
-
 ## NOTES (in Japanese) {style="text-align: left;"}
 
 :::{#notes-preview}
@@ -96,8 +90,6 @@ My work is published in *Social Science & Medicine* and journals in Japanese.
 <div style="text-align: right; margin-top: 10px;">
   <a href="notes/index.qmd" class="read-more-btn">→ View All</a>
 </div>
-
-## NOTES (in Japanese) {style="text-align: left;"}
 
 ## CV {style="text-align: left;"}
 

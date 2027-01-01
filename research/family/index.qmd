@@ -12,6 +12,7 @@ status: peer-reviewed-papers-ja
 paperlink: "https://doi.org/10.34393/rousha.44.3_231"
 pub-info:
   journal: Japanese Journal of Gerontology
+  year: 2022
 hide-detail: false
 pub-status: 
   # status: Writing

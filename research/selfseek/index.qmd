@@ -17,5 +17,6 @@ pub-info:
   coauthors: >-
     Hiroshi Murayama, Ikuko Sugawara
   journal: Journal of Applied Gerontology
+  year: 2022
 hide-detail: false
 ---

@@ -2,6 +2,8 @@ project:
   type: website
   pre-render: "typst compile --root . --font-path cv/assets/font cv/cv.typ cv/cv.pdf"
   output-dir: docs
+  resources:
+    - CNAME # 独自ドメイン（公開のたびに消えないように含める）
   preview: 
     # port: 5556
     # browser: true

@@ -14,6 +14,7 @@ status: peer-reviewed-papers-ja
 paperlink: "https://doi.org/10.4057/jsr.74.768"
 pub-info:
   journal: Japanese Sociological Review
+  year: 2024
 hide-detail: false
 ---
 

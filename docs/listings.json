@@ -5,7 +5,7 @@
       "/profile/retirement/index.html",
       "/profile/healthdisparity/index.html",
       "/profile/family_dynamics/index.html",
-      "/research/rethet/index.html",
+      "/research/scaffold/index.html",
       "/research/gapclose/index.html",
       "/research/wealth/index.html",
       "/research/widowtransfer/index.html",
@@ -44,7 +44,7 @@
   {
     "listing": "/research/index.html",
     "items": [
-      "/research/rethet/index.html",
+      "/research/scaffold/index.html",
       "/research/gapclose/index.html",
       "/research/wealth/index.html",
       "/research/widowtransfer/index.html",

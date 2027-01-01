@@ -63,6 +63,11 @@
                                     <%= item['pub-info'].journal %>
                                 </div>
                             <% } %>
+                            <% if (item['pub-info'] && item['pub-info'].year) { %>
+                                <div class="research-year">
+                                    <%= item['pub-info'].year %>
+                                </div>
+                            <% } %>
                             </div>
                     </div>
                     <% if (item.image) { %>
