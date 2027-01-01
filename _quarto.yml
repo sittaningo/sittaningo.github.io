@@ -1,6 +1,9 @@
 project:
   type: website
+  pre-render: "typst compile --root . --font-path cv/assets/font cv/cv.typ cv/cv.pdf"
   output-dir: docs
+  resources:
+    - CNAME # 独自ドメイン（公開のたびに消えないように含める）
   preview: 
     # port: 5556
     # browser: true
@@ -9,22 +12,17 @@ project:
 
 website:
   title: "Shingo Nitta"
-  favicon: "{{< fluent animal-turtle-20-regular >}}"
-  # site-url: https://shingonitta.com
+  favicon: "image/icon.png"
+  google-analytics: "G-2PTNBK5B3H"
+  open-graph: true
+  twitter-card:
+    site: "@shingo_nitta"
+    card-style: summary_large_image # 画像を大きく表示
+  site-url: "https://shingonitta.com"
   # repo-url: https://github.com/ningositta/ningositta.github.io
 
 
-  navbar:
-    # pinned: true
-    left:
-      - href: index.qmd
-        text: "HOME"
-      - text: "PROFILE"
-        file: profile/index.qmd
-      - text: "RESEARCH"
-        file: research/index.qmd
-      - text: "NOTES"
-        file: notes/index.qmd
+
 
 # {{< iconify material-symbols home-outline >}}
 
@@ -32,3 +30,4 @@ format:
   html:
     theme: 
       light: [simplex, format/custom.scss]
+    include-in-header: format/header.html

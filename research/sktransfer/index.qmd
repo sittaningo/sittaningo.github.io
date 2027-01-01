@@ -1,19 +1,20 @@
 ---
-title: "高年齢者の企業間移動と職業スキルの移転"
+title: "Employer Change and Occupational Skill Transfer of Older Workers"
 # subtitle: "Occupational Skill Allocation over the Life Course in Japan"
 date: 2023-08-31
 author:
-  - name: 新田真悟
+  - name: Shingo Nitta
     url: "https://shingonitta.com/"
-    affiliation: 東京大学大学院
+    affiliation: The University of Tokyo
 categories:
   - Older Workers
   - Occupational Mobility
   - Task/Skill
-status: peer-reviewed-papers
+status: peer-reviewed-papers-ja
 paperlink: "https://doi.org/10.11218/ojjams.38.59"
 pub-info:
-  journal: 理論と方法
+  journal: Sociological Theory and Methods
+  year: 2023
 hide-detail: false
 pub-status: 
   # status: Writing

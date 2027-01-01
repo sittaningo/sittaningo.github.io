@@ -1,0 +1,19 @@
+---
+title: "Short- and Long-term Dynamics of Depression after Widowhood in Japan"
+subtitle: "A Gendered Approach"
+date: 2025-01-12
+author:
+  - name: Shingo Nitta
+    url: "https://shingonitta.com/"
+    affiliation: Gakushuin University
+  - name: Misaki Matano
+categories:
+  - Family
+  - Widowhood
+  - Event Study
+status: work-in-progress
+pub-info:
+  links:
+hide-detail: true
+pub-status: 
+---

@@ -4,7 +4,8 @@ date: 2022-04-04
 author: 新田真悟
 categories:
   - Data Analysis
-  - Japanese Onet
+  - O*NET
+  - Occupation
 ---
 
 # はじめに

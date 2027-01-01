@@ -1,0 +1,49 @@
+---
+title: 読書メモ：Grätz et al. (2025)
+author:
+  - name: Shingo Nitta
+    corresponding: true
+    affiliations:
+      - name: Japan Society for the Promotion of Science
+      - name: Gakushuin University
+date: 2026/11/16
+format: html
+categories:
+  - Readings
+execute: 
+  echo: false
+---
+
+# 2026
+
+## 学部演習
+
+Case, Anne and Angus Deaton, 2020, *Deaths of Despair and the Future of Capitalism*, Princeton: Princeton University Press.（松本裕訳，2021，『絶望死のアメリカ――資本主義がめざすべきもの』みすず書房．）
+
+Kearney, Melissa S., 2023, *The Two-Parent Privilege: How Americans Stopped Getting Married and Started Falling Behind*, Chicago: The University of Chicago Press.（鹿田昌美訳，2025，『なぜ子どもの将来に両親が重要なのか――家族格差の経済学』慶應義塾大学出版会．）
+
+Cohen, Philip N. 2024. “Turning the Tide: A Value-Laden Proposition.” *Contemporary Sociology* 53(3):212–18. doi:10.1177/00943061241240874d.
+
+Hayford, Sarah R. 2024. “Melissa S. Kearney The Two Parent Privilege: How Americans Stopped Getting Married and Started Falling Behind University of Chicago Press, 2023, 240 p., $25.00.” *Population and Development Review* 50(2):581–85. doi:10.1111/padr.12631.
+
+## 大学院ゼミ
+
+Gonsalves, Tara. 2025. “(Trans)National Gender Expertise and the Politics of Recognition.” *American Sociological Review* 90(6):1021–59. doi:10.1177/00031224251388654.
+
+Jiang, Wenhao. 2025. “The Cultural Devaluation of Feminized Work: The Evolution of U.S. Occupational Prestige and Gender Typing in Linguistic Representations, 1900 to 2019.” *American Sociological Review* 90(5):755–87. doi:10.1177/00031224251362351.
+
+Lee, Wilson Y., J. Nicholas Hobbs, Steven Hobaica, Jonah P. DeChants, Myeshia N. Price, and Ronita Nath. 2024. “State-Level Anti-Transgender Laws Increase Past-Year Suicide Attempts among Transgender and Non-Binary Young People in the USA.” *Nature Human Behaviour* 1–11. doi:10.1038/s41562-024-01979-5.
+
+Lin, Ken-Hou, and Koit Hung. 2022. “The Network Structure of Occupations: Fragmentation, Differentiation, and Contagion.” *American Journal of Sociology* 127(5):1551–1601. doi:10.1086/719407.
+
+Marquis, Christopher, András Tilcsik, and Ying Zhang. 2024. “Attractiveness and Attainment: Status, Beauty, and Jobs in China and the United States.” *American Journal of Sociology* 129(6):1720–62. doi:10.1086/729834.
+
+Monk, Ellis P. 2022. “Inequality without Groups: Contemporary Theories of Categories, Intersectional Typicality, and the Disaggregation of Difference.” *Sociological Theory* 40(1):3–27. doi:10.1177/07352751221076863.
+
+Mugiyama, Ryota, and Kohei Toyonaga. 2026. “Changing Regional University Availability and Inequality of Educational Opportunity in Japan.” *European Sociological Review* jcag011. doi:10.1093/esr/jcag011. 
+
+Torche, Florencia, and Alejandra Abufhele. 2021. “The Normativity of Marriage and the Marriage Premium for Children’s Outcomes.” *American Journal of Sociology* 126(4):931–68. doi:10.1086/713382.
+
+Valentino, Lauren, and Evangeline Warren. 2025. “Cultural Heterogeneity in Americans’ Definitions of Racism, Sexism, and Classism: Results from a Mixed-Methods Study.” *American Journal of Sociology* 130(4):846–92. doi:10.1086/733194.
+
+Zhao, Linda. 2025. “Uneven Mixing, Network Segregation, and Immigrant Integration.” *American Sociological Review* 90(3):521–59. doi:10.1177/00031224251336471.

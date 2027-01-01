@@ -1,20 +1,22 @@
 ---
-title: "移動経路にみる就業高年齢者の特徴と就業理由"
-subtitle: "自己開拓に着目して"
+title: "The Characteristics and Work Reasons of Older Workers in Relation to Employment Pathways"
+subtitle: "Focusing on Self-seeking"
 date: 2022-08-15
 author:
-  - name: 新田真悟
+  - name: Shingo Nitta
     url: "https://shingonitta.com/"
-    affiliation: 東京大学大学院
-  - name: 村山洋史
-  - name: 菅原育子
+    affiliation: The University of Tokyo
+  - name: Hiroshi Murayama
+  - name: Ikuko Sugawara
 categories:
   - Older Workers
   - Occupational Mobility
-status: peer-reviewed-papers
+status: peer-reviewed-papers-ja
+paperlink: "https://doi.org/10.60455/sagj.16.1_23"
 pub-info:
   coauthors: >-
-    村山洋史・菅原育子
-  journal: 応用老年学
-hide-detail: true
+    Hiroshi Murayama, Ikuko Sugawara
+  journal: Journal of Applied Gerontology
+  year: 2022
+hide-detail: false
 ---

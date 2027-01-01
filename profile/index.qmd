@@ -9,25 +9,25 @@ listing:
 
 ### RESEARCH INTEREST
 
-専門はエイジングとライフコースの社会学および社会階層論です。計量分析をもちいてエイジングの社会的過程や不平等の生成過程を研究しています。
+My research interests lie in the sociology of aging and the life course, as well as social stratification. I employ quantitative methods to study the social processes of aging and the mechanisms that generate inequality.
 
 ::: {#interests}
 :::
 
 ### CAREER
- <!-- {{< iconify fa-solid chalkboard-teacher >}}  -->
 
-- 2024年4月–現在: 日本学術振興会特別研究員PD（学習院大学法学部政治学科）
+- April 2026 – Present: Lecturer, Faculty of Urban Innovation, Yokohama National University
 
-<!-- ![](../image/career.svg){fig-align="left" width=700} -->
+- April 2024 – March 2026: JSPS Post-doctral Research Fellow, Department of Political Science, Faculty of Law, Gakushuin University
+
 
 ### EDUCATION
- <!-- {{< iconify mdi education-outline >}} -->
 
-- 2021年4月–2024年3月: 東京大学大学院人文社会系研究科社会文化研究専攻社会学専門分野博士課程
+- April 2021 – March 2024: Ph.D. in Sociology, Graduate School of Humanities and Sociology, The University of Tokyo
 
-- 2019年4月–2021年3月: 東京大学大学院人文社会系研究科社会文化研究専攻社会学専門分野修士課程
+- April 2019 – March 2021: M.A. in Sociology, Graduate School of Humanities and Sociology, The University of Tokyo
 
-- 2015年4月–2019年3月: 早稲田大学文化構想学部現代人間論系
+- April 2015 – March 2019: B.A., School of Culture, Media and Society, Waseda University
 
-<!-- ![](../image/education.svg){fig-align="left" width=700} -->
+<br>
+<a href="../index.qmd" style="display: inline-block; margin-top: 40px; font-weight: bold; text-decoration: none; color: #444;">← Home</a>

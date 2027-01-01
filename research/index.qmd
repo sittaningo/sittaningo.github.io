@@ -16,3 +16,6 @@ date-format: "MMMM D, YYYY"
 
 :::{#projects}
 :::
+
+<br>
+<a href="../index.qmd" style="display: inline-block; margin-top: 40px; font-weight: bold; text-decoration: none; color: #444;">← Home</a>

@@ -1,0 +1,9 @@
+lang:
+  title: 	LANGUAGES
+  description: JAPANESE, ENGLISH
+programming:
+  title: STATISTICAL SKILLS
+  description: R, Stata
+markup:
+  title: MARKUP LANGUAGES
+  description: Quarto, LaTeX

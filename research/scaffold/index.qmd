@@ -1,0 +1,20 @@
+---
+title: "Double Scaffold of Retirement on Subsequent Health"
+subtitle: "Revisiting Spatio-Temporality and Finance Through the Feature-Wide Effect Heterogeneity"
+date: 2026-11-01
+author:
+  - name: Shingo Nitta
+    url: "https://shingonitta.com/"
+    affiliation: Yokohama National University
+categories:
+  - Health
+  - Retirement
+  - Causal Inference
+  - International Comparison
+status: peer-reviewed-papers
+paperlink: "https://doi.org/10.1177/01640275261502779"
+pub-info:
+  journal: Research on Aging
+  year: 2026
+hide-detail: false
+---
