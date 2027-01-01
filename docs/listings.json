@@ -36,12 +36,6 @@
     ]
   },
   {
-    "listing": "/lecture/index.html",
-    "items": [
-      "/lecture/reading_papers/index.html"
-    ]
-  },
-  {
     "listing": "/research/index.html",
     "items": [
       "/research/scaffold/index.html",
@@ -53,6 +47,12 @@
       "/research/sktransfer/index.html",
       "/research/family/index.html",
       "/research/selfseek/index.html"
+    ]
+  },
+  {
+    "listing": "/lecture/index.html",
+    "items": [
+      "/lecture/reading_papers/index.html"
     ]
   },
   {
