@@ -1,0 +1,46 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(//**/data/**)",
+      "Edit(//**/data/**)",
+      "Read(//**/Data/**)",
+      "Edit(//**/Data/**)",
+      "Edit(//etc/claude-code/**)",
+      "Edit(//home/rstudio/.claude/settings*.json)"
+    ]
+  },
+  "sandbox": {
+    "enabled": true,
+    "failIfUnavailable": true,
+    "allowUnsandboxedCommands": false,
+    "enableWeakerNestedSandbox": true,
+    "allowNestedUserNamespaces": false,
+    "filesystem": {
+      "disabled": false,
+      "allowManagedReadPathsOnly": true,
+      "denyRead": [
+        "/workspaces/**/data",
+        "/workspaces/**/Data",
+        "/home/rstudio/work/**/data",
+        "/home/rstudio/work/**/Data"
+      ],
+      "allowWrite": [
+        "/workspaces",
+        "/home/rstudio/work",
+        "/home/rstudio/.cache"
+      ]
+    },
+    "network": {
+      "allowedDomains": [
+        "github.com",
+        "*.github.com",
+        "*.githubusercontent.com",
+        "cran.r-project.org",
+        "cloud.r-project.org",
+        "api.crossref.org",
+        "shingonitta.com",
+        "sittaningo.github.io"
+      ]
+    }
+  }
+}
